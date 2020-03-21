@@ -31,7 +31,7 @@ Allows students, faculty, and all non-academic staff to manage tasks with the fl
 12. Graphical view of students’ performance
 
 ## Tools:
-Server side programming language: PHP
-Scripting and styling languages: HTML and CSS
-Client side scripting: JavaScript and AJAX 
-Database: MYSQL
+* Server side programming language: PHP
+* Scripting and styling languages: HTML and CSS
+* Client side scripting: JavaScript and AJAX 
+* Database: MYSQL
