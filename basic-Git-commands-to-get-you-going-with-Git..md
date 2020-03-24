@@ -7,18 +7,18 @@
 
 
 ### Configure the author name and email address to be used with your commits.
-- **C:\wamp64\www\mis>** git config --global user.name **achchuthany**
-- **C:\wamp64\www\mis>** git config --global user.email **achchuthan@slgti.ac.lk**
+- **C:\wamp64\www\erms>** git config --global user.name **achchuthany**
+- **C:\wamp64\www\erms>** git config --global user.email **achchuthan@slgti.ac.lk**
 
 ### Fetch and merge changes on the remote server to your working directory:
-- **C:\wamp64\www\mis>** git pull origin master
+- **C:\wamp64\www\erms>** git pull origin master
 
 ### Add one or more files to staging (index):
-- **C:\wamp64\www\mis>** git add **index.php**
+- **C:\wamp64\www\erms>** git add **index.php**
 ### Commit changes to head (but not yet to the remote repository):
-- **C:\wamp64\www\mis>** git commit -m **"_your comment about this changes_"**
+- **C:\wamp64\www\erms>** git commit -m **"_your comment about this changes_"**
 ### Send changes to the master branch of your remote repository:
-- **C:\wamp64\www\mis>** git push -u origin master
+- **C:\wamp64\www\erms>** git push -u origin master
 
 ### clean the working tree
-- **C:\wamp64\www\mis>** git reset --hard
+- **C:\wamp64\www\erms>** git reset --hard
